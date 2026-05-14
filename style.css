@@ -1,0 +1,214 @@
+* {
+
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+
+header {
+
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+nav {
+
+  margin-top: 10px;
+}
+
+nav a {
+
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+
+  color: yellow;
+}
+
+/* Hero Section */
+
+.hero {
+
+  background-color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.profile-image {
+
+  width: 200px;
+  height: 200px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 4px solid blue;
+
+  margin-bottom: 20px;
+}
+
+.hero h2 {
+
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+
+  color: gray;
+  margin-bottom: 20px;
+}
+
+button {
+
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+
+  background-color: darkblue;
+}
+
+/* Sections */
+
+section {
+
+  padding: 40px;
+}
+
+/* Skills */
+
+.skills-container {
+
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.skill-box {
+
+  background-color: white;
+  padding: 15px 20px;
+  border-radius: 5px;
+}
+
+/* Projects */
+
+.projects-container {
+
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.project-card {
+
+  background-color: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.project-card:hover {
+
+  transform: scale(1.05);
+}
+
+.project-image {
+
+  width: 100%;
+  height: 180px;
+
+  object-fit: cover;
+
+  border-radius: 10px;
+
+  margin-bottom: 10px;
+}
+
+/* Social Links */
+
+.social-links {
+
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.social-links a {
+
+  text-decoration: none;
+  background-color: #111;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.social-links a:hover {
+
+  background-color: blue;
+}
+
+/* Contact */
+
+form {
+
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin-top: 20px;
+}
+
+input,
+textarea {
+
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+small {
+
+  color: red;
+  margin-bottom: 10px;
+}
+
+#successMessage {
+
+  color: green;
+  margin-top: 10px;
+}
+
+/* Footer */
+
+footer {
+
+  background-color: #111;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Rushikesh Portfolio
+  </title>
+
+  <link
+    rel="stylesheet"
+    href="style.css" >
+</head>
+<body>
+  <header>
+
+    <h1 id="title">
+      Rushikesh Bhutekar
+    </h1>
+
+    <p>
+      Java Full Stack Developer
+    </p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+  <section class="hero">
+
+    <img
+      src="images/photo.jpeg"
+      alt="Rushikesh Profile"
+      class="profile-image"
+    >
+
+    <h2 id="welcomeText">
+      Welcome To My Portfolio
+    </h2>
+
+    <p>
+      Passionate Java Full Stack Developer
+      skilled in Java, HTML, CSS,
+      JavaScript, Spring Boot and MySQL.
+    </p>
+
+    <button id="changeTextBtn">
+      Click Me
+    </button>
+
+    <h3 id="clock"></h3>
+
+  </section>
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a B.Tech Computer Science student
+      and aspiring Java Full Stack Developer.
+      I enjoy building modern and responsive
+      websites.
+    </p>
+</section>
+  !-- Skills Section -->
+
+  <section id="skills">
+
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+
+      <div class="skill-box">Java</div>
+
+      <div class="skill-box">HTML</div>
+
+      <div class="skill-box">CSS</div>
+
+      <div class="skill-box">JavaScript</div>
+
+      <div class="skill-box">Spring Boot</div>
+
+      <div class="skill-box">MySQL</div>
+
+    </div>
+
+  </section>
+  <section id="projects">
+
+    <h2>Projects</h2>
+
+    <div class="projects-container">
+
+      <div class="project-card">
+
+        <img
+          src="images/AITranslator.png"
+          alt="AI Project"
+          class="project-image"
+        >
+
+        <h3>
+          AI Live Speech Translation
+        </h3>
+
+        <p>
+          AI based speech translation
+          application using NLP and
+          Machine Learning.
+        </p>
+
+      </div>
+      <div class="project-card">
+
+        <img
+          src="images/portfolio.png"
+          alt="Portfolio Project"
+          class="project-image"
+        >
+
+        <h3>
+          Interactive Portfolio
+        </h3>
+
+        <p>
+          Portfolio website created using
+          HTML, CSS and JavaScript.
+        </p>
+
+      </div>
+
+      <div class="project-card">
+
+        <img
+          src="images/joke API.png"
+          alt="joke API"
+          class="project-image"
+        >
+
+        <h3>
+         to get joke
+        </h3>
+
+        <p>
+          JavaScript based task manager
+          with add/remove functionality.
+        </p>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <section id="social">
+
+    <h2>Connect With Me</h2>
+
+    <div class="social-links">
+
+      <a
+        href="https://github.com/rushikeshbhutekar"
+        target="_blank"
+      >
+        GitHub
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/rushikesh-bhutekar1/"
+        target="_blank"
+      >
+        LinkedIn
+      </a>
+
+    </div>
+
+  </section>
+  <section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+      <input
+        type="text"
+        id="name"
+        placeholder="Enter Your Name"
+      >
+
+      <small id="nameError"></small>
+
+      <input
+        type="email"
+        id="email"
+        placeholder="Enter Your Email"
+      >
+
+      <small id="emailError"></small>
+
+      <textarea
+        id="message"
+        placeholder="Enter Message"
+      ></textarea>
+
+      <small id="messageError"></small>
+
+      <button type="submit">
+        Send Message
+      </button>
+
+      <p id="successMessage"></p>
+
+    </form>
+
+  </section>
+  <footer>
+
+    <p>
+      © 2026 Rushikesh Bhutekar
+    </p>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
